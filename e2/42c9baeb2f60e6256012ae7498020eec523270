@@ -1,0 +1,26 @@
+video/src/vonage_video/models/__init__.py
+  s_4a68b5f0468399::t_38738fef83f0b5 88
+  s_4a68b5f0468399::t_83b03e0fa4186a 35
+video/tests/test_audio_connector.py
+  s_4a68b5f0468399::t_43cad46925e0c6 101
+  s_4a68b5f0468399::t_8546562a30d6a9 16-20,52,66,72-81
+  s_4a68b5f0468399::t_d140016e894893 82-83
+video/src/vonage_video/models/audio_connector.py
+  s_4a68b5f0468399::t_48766caff5ad6a 45
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "e242c9baeb2f60e6256012ae7498020eec523270",
+  "prompts": {},
+  "sessions": {
+    "s_4a68b5f0468399": {
+      "agent_id": {
+        "tool": "kiro",
+        "id": "sess_b7bc701e-3f5d-4ade-b7c1-787d1ca2b4cf",
+        "model": "auto"
+      },
+      "human_author": "Toni Padilla <toni.padilla@vonage.com>"
+    }
+  }
+}
